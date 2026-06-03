@@ -17,12 +17,31 @@
     {% endif %}
 
     <form action="/login" method="POST">
-        <input type="text" name="username" placeholder="Username" required>
 
-        <input type="password" name="password" placeholder="Password" required>
+        <input
+            type="text"
+            name="username"
+            placeholder="Username"
+            required
+        >
+
+        <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            required
+        >
 
         <button type="submit">Login</button>
+
     </form>
+
+    <div class="auth-link">
+        <p>
+            Don't have an account?
+            <a href="/register">Create Account</a>
+        </p>
+    </div>
 </div>
 
 </body>
